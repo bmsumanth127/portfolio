@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B M Sumanth | Software Developer</title>
+    <meta name="description" content="Portfolio of B M Sumanth, a software developer with a strong foundation in programming, Java, and Python.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+
+    <header>
+        <nav>
+            <div class="logo">BMS.</div>
+            <button id="themeToggle" aria-label="Toggle Theme">
+                <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="4.22" x2="19.78" y2="5.64"></line>
+                </svg>
+                <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Chapter 1: Introduction (Asymmetric Layout) -->
+        <section id="introduction" class="hero">
+            <div class="hero-grid">
+                <div class="hero-left">
+                    <h1 class="reveal-text">B M<br>Sumanth</h1>
+                </div>
+                <div class="hero-right">
+                    <div class="subtitle-wrapper reveal-text delay-1">
+                        <span class="typewriter-text" id="typewriter">Software Developer</span>
+                    </div>
+                    <p class="summary reveal-text delay-2">
+                        A BCA graduate focused on building clean, efficient, and robust software solutions. With a strong foundation in Java and Python, I turn complex problems into elegant code.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 2 & 3: Sticky Story & Education -->
+        <section class="sticky-section">
+            <div class="sticky-container">
+                <div class="sticky-title observe-me">
+                    <h2>Where It Began</h2>
+                </div>
+                <div class="sticky-content">
+                    <div class="story-block observe-me">
+                        <p>
+                            My journey started with a deep curiosity about how things work behind the screen. This curiosity naturally led me to pursue a Bachelor of Computer Applications, where I built strong programming fundamentals from the ground up.
+                        </p>
+                        <p>
+                            Rather than just learning syntax, I focused on understanding the underlying principles—object-oriented design, data structures, and the logic that makes systems reliable.
+                        </p>
+                    </div>
+
+                    <div class="education-block observe-me">
+                        <h3>Building the Foundation</h3>
+                        <div class="education-card">
+                            <div class="edu-header">
+                                <h4>Bachelor of Computer Applications</h4>
+                                <span class="edu-year">Completed 2026</span>
+                            </div>
+                            <p class="institution">GVPP Government First Grade College</p>
+                            <p class="status">Final Results Awaited</p>
+                            
+                            <h5 class="coursework-title">Core Coursework</h5>
+                            <ul class="coursework-list">
+                                <li>Data Structures</li>
+                                <li>Object-Oriented Programming</li>
+                                <li>Database Management Systems</li>
+                                <li>Operating Systems</li>
+                                <li>Computer Networks</li>
+                                <li>Software Engineering</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 4: Projects (Staggered Layout) -->
+        <section id="projects" class="chapter stagger-section">
+            <h2 class="chapter-title observe-me">Turning Knowledge into Projects</h2>
+            <p class="chapter-intro observe-me delay-1">Theory is meaningless without practice. Here are the systems I've built to solve real-world problems.</p>
+            
+            <div class="project-masonry">
+                <!-- Project 1 -->
+                <article class="project-card observe-me offset-card-1">
+                    <div class="project-mockup terminal-mockup">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-body">
+                            <code>> java StudentManagementSystem</code>
+                            <code>Loading database...</code>
+                            <code>System ready. 124 records loaded.</code>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Student Management System</h3>
+                        <p>A comprehensive system to manage student records, grades, and administrative tasks efficiently.</p>
+                        <div class="tech-stack">
+                            <span>Java</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card observe-me offset-card-2">
+                    <div class="project-mockup window-mockup">
+                        <div class="window-header">library_system.py</div>
+                        <div class="window-body">
+                            <div class="mock-table">
+                                <div class="mock-row header"><span>ID</span><span>Title</span><span>Status</span></div>
+                                <div class="mock-row"><span>01</span><span>Clean Code</span><span class="badge">Issued</span></div>
+                                <div class="mock-row"><span>02</span><span>Design Patterns</span><span class="badge available">Avail</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Library Management System</h3>
+                        <p>An intuitive tool for tracking book inventory, automating checkouts, and managing library operations.</p>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card observe-me offset-card-3">
+                    <div class="project-mockup web-mockup">
+                        <div class="web-header">
+                            <div class="address-bar">portfolio.local</div>
+                        </div>
+                        <div class="web-body">
+                            <div class="mock-hero"></div>
+                            <div class="mock-content"></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A handcrafted digital presence demonstrating an eye for design, responsive layouts, and modern web practices.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Chapter 5 & 6: Bento Box Grid (Skills & Beyond Code) -->
+        <section id="bento" class="chapter bento-section">
+            <h2 class="chapter-title observe-me">The Toolkit</h2>
+            
+            <div class="bento-grid">
+                
+                <!-- Tile 1: Languages -->
+                <div class="bento-tile bento-large observe-me">
+                    <h3>Languages</h3>
+                    <div class="bento-tags">
+                        <span>Java</span>
+                        <span>Python</span>
+                        <span>C</span>
+                        <span>JavaScript</span>
+                        <span>SQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <!-- Tile 2: Core Concepts -->
+                <div class="bento-tile bento-tall observe-me delay-1">
+                    <h3>Core Concepts</h3>
+                    <ul class="bento-list">
+                        <li>Data Structures & Algorithms</li>
+                        <li>Object-Oriented Programming</li>
+                        <li>Database Management Systems</li>
+                        <li>Operating Systems</li>
+                        <li>Computer Networks</li>
+                    </ul>
+                </div>
+
+                <!-- Tile 3: Databases & Tools -->
+                <div class="bento-tile observe-me delay-2">
+                    <h3>Tools</h3>
+                    <div class="bento-tags">
+                        <span>MySQL</span>
+                        <span>PostgreSQL</span>
+                        <span>Git & GitHub</span>
+                        <span>VS Code</span>
+                        <span>Postman</span>
+                    </div>
+                </div>
+
+                <!-- Tile 4: Approach (Beyond Code) -->
+                <div class="bento-tile bento-wide observe-me">
+                    <h3>Approach</h3>
+                    <p>I am a quick learner who thrives on problem-solving. Whether it's debugging a complex logic flaw or designing a database schema, I approach every challenge with patience and analytical thinking.</p>
+                </div>
+
+                <!-- Tile 5: Communication -->
+                <div class="bento-tile observe-me delay-1">
+                    <h3>Communication</h3>
+                    <ul class="bento-list subtle">
+                        <li>English</li>
+                        <li>Kannada</li>
+                        <li>Hindi</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Chapter 7: Let's Build Something -->
+        <section id="contact" class="chapter contact-section observe-me">
+            <div class="contact-big">
+                <h2>Let's Build Something</h2>
+                <a href="mailto:bmsumanth127@gmail.com" class="big-email">Say Hello →</a>
+            </div>
+            
+            <div class="contact-footer">
+                <a href="B%20M%20Sumanth.pdf" target="_blank" class="contact-link">View Resume</a>
+                
+                <div class="social-links">
+                    <a href="https://github.com/bmsumanth127" target="_blank" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sumanth-bm" target="_blank" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Designed and built with intent by B M Sumanth.</p>
+        <p class="location">Karnataka, India &bull; &copy; <span id="year"></span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
